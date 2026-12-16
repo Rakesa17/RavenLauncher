@@ -1,6 +1,6 @@
 # RavenLauncher
 
-**RavenLauncher** adalah *firmware launcher* dan *SD Card OTA flasher* ringan untuk **ESP32**. Proyek ini dirancang agar Anda dapat menyimpan banyak file firmware (`.bin`) di dalam kartu MicroSD, menavigasinya melalui layar OLED 128x64, dan menginstal firmware pilihan langsung ke partisi OTA ESP32 secara mandiri tanpa komputer.
+**RavenLauncher** adalah *firmware launcher* dan *SD Card OTA flasher* ringan buatan saya Rakesa untuk **ESP32**. Proyek ini dirancang agar Anda dapat menyimpan banyak file firmware (`.bin`) di dalam kartu MicroSD, menavigasinya melalui layar OLED 128x64, dan menginstal firmware pilihan langsung ke partisi OTA ESP32 secara mandiri tanpa komputer.
 
 ---
 
